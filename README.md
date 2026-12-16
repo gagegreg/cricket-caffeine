@@ -1,6 +1,10 @@
 # Caffeine and neural activity in crickets
 
-Does caffeine change how often cricket neurons fire? This student project builds on the neuropharmacology experiment in Unit 1.4 of the Backyard Brains curriculum. The control → control recordings help show how firing changes after a second treatment even without caffeine.
+Does caffeine change how often cricket neurons fire? This student project builds on the neuropharmacology experiment in Unit 1.4 of the Backyard Brains curriculum.
+
+## Why include a caffeine-only group?
+
+In the control → caffeine group, the first injection might change how the neurons respond to caffeine. The caffeine-only group lets us observe the response to caffeine without a prior injection. The control → control groups show how firing changes after a second injection without caffeine.
 
 ## Recording groups
 
