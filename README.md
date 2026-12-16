@@ -2,20 +2,26 @@
 
 Does caffeine change how often cricket neurons fire? This student project builds on the neuropharmacology experiment in Unit 1.4 of the Backyard Brains curriculum.
 
-## Why include a caffeine-only group?
+## Comparing the first injections
 
-In the control → caffeine group, the first injection might change how the neurons respond to caffeine. The caffeine-only group lets us observe the response to caffeine without a prior injection. The control → control groups show how firing changes after a second injection without caffeine.
+An initial saline injection might change the response to a later caffeine injection. To check for a caffeine effect without that complication, the team added a caffeine-only group. The key comparison is **caffeine first versus saline first**. It uses the response to caffeine in row 3 and the response to the first saline injection in rows 1, 2 and 4.
+
+The saline → saline groups help assess how firing changes after a second injection without caffeine. The saline → caffeine group shows the response when caffeine follows saline.
+
+## Preliminary observation
+
+The team saw **no clear caffeine effect**, even when caffeine was the first and only injection. These recordings provide a reference for future comparisons. Two questions remain open. Is there little or no effect at the dose tested? Would a higher dose change the response?
 
 ## Recording groups
 
-The table groups the 15 expected files in the order shown on the lab whiteboard. An arrow gives the order of treatments. The two control → control groups appear separately on the board.
+The table follows the order of the lab whiteboard. Saline was the control. Arrows show the order of injections. The two saline → saline groups appear separately on the board.
 
-| Whiteboard row | Treatment sequence | Expected files | Volume noted |
+| Whiteboard row | Injection sequence | Expected files | Volume noted |
 | --- | --- | ---: | --- |
-| 1 | Control → control | 2 | 0.01 mL |
-| 2 | Control → caffeine | 4 | 0.01 mL |
+| 1 | Saline → saline | 2 | 0.01 mL |
+| 2 | Saline → caffeine | 4 | 0.01 mL |
 | 3 | Caffeine only | 3 | 0.01 mL |
-| 4 | Control → control | 6 | 0.01 mL (uncertain) |
+| 4 | Saline → saline | 6 | 0.01 mL (uncertain) |
 | | **Total** | **15** | |
 
 The board labels the caffeine solution in rows 2 and 3 as **2 mg/mL**. The volume in row 4 is a handwritten correction marked “pretty sure.”
