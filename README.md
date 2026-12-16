@@ -10,7 +10,7 @@ The table groups the 15 expected files in the order shown on the lab whiteboard.
 | --- | --- | ---: | --- |
 | 1 | Control → control | 2 | 0.01 mL |
 | 2 | Control → caffeine | 4 | 0.01 mL |
-| 3 | Caffeine (second treatment unclear) | 3 | 0.01 mL |
+| 3 | Caffeine only | 3 | 0.01 mL |
 | 4 | Control → control | 6 | 0.01 mL (uncertain) |
 | | **Total** | **15** | |
 
